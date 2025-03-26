@@ -21,7 +21,7 @@
   <tbody>
     <tr>
       <td>
-      <img width=200 src="https://github.com/FRONTENDBOOTCAMP-13th/EagleSauce/blob/develop/public/assets/images/psh.png" alt="박상희">
+      <img width=100 src="https://github.com/FRONTENDBOOTCAMP-13th/EagleSauce/blob/develop/public/assets/images/psh.png" alt="박상희">
       </td>
       <td>박상희</td>
       <td>팀장<br/>🧑‍💼스크럼마스터</td>
@@ -30,7 +30,7 @@
     </tr>
     <tr>
       <td>
-      <img width=200 src="https://github.com/FRONTENDBOOTCAMP-13th/EagleSauce/blob/develop/public/assets/images/kjo.png" alt="김준오">
+      <img width=100 src="https://github.com/FRONTENDBOOTCAMP-13th/EagleSauce/blob/develop/public/assets/images/kjo.png" alt="김준오">
       </td>
       <td>김준오</td>
       <td>팀원<br/>🔋열정충전기</td>
@@ -39,7 +39,7 @@
     </tr>
     <tr>
       <td>
-      <img width=200 src="https://github.com/FRONTENDBOOTCAMP-13th/EagleSauce/blob/develop/public/assets/images/psy.png" alt="박선영">
+      <img width=100 src="https://github.com/FRONTENDBOOTCAMP-13th/EagleSauce/blob/develop/public/assets/images/psy.png" alt="박선영">
       </td>
       <td>박선영</td>
       <td>팀원<br/>🤖문서로봇</td>
@@ -48,7 +48,7 @@
     </tr>
     <tr>
       <td>
-      <img width=200 src="https://github.com/FRONTENDBOOTCAMP-13th/EagleSauce/blob/develop/public/assets/images/pjh.png" alt="박준환">
+      <img width=100 src="https://github.com/FRONTENDBOOTCAMP-13th/EagleSauce/blob/develop/public/assets/images/pjh.png" alt="박준환">
       </td>
       <td>박준환</td>
       <td>팀원<br/>🔍디테일장인</td>
