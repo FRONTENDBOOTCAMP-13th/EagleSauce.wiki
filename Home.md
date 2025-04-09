@@ -57,35 +57,3 @@
     </tr>
   </tbody>
 </table>
-
-## ⚙️ 기술스택
-| 분류 | 기술 | 
-|:------:|:------:|
-|프론트엔드|<img src="https://img.shields.io/badge/html5-E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />&nbsp;<img src="https://img.shields.io/badge/css3-1572B6.svg?style=for-the-badge&logo=css3&logoColor=white" />&nbsp;<img src="https://img.shields.io/badge/tailwindcss-1daabb.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" />&nbsp;<img src="https://img.shields.io/badge/javascript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=20232a" />|
-|빌드툴|<img src="https://img.shields.io/badge/Vite-646cff.svg?style=for-the-badge&logo=Vite&logoColor=white" />&nbsp;|
-|협업툴|<img src="https://img.shields.io/badge/github-181717.svg?style=for-the-badge&logo=github&logoColor=white" />&nbsp;<img src="https://img.shields.io/badge/Discord-5865f2.svg?style=for-the-badge&logo=Discord&logoColor=white" />&nbsp;<img src="https://img.shields.io/badge/notion-000000.svg?style=for-the-badge&logo=notion&logoColor=white" />&nbsp;|
-|디자인&개발환경|<img src="https://img.shields.io/badge/figma-f01f7a.svg?style=for-the-badge&logo=figma&logoColor=white" />&nbsp;<img src="https://img.shields.io/badge/vscode-1572B6.svg?style=for-the-badge&logo=vscode&logoColor=white" />|
-
-## 📂 프로젝트 구조
-```
-📂EagleSauce
-├── 📂assets/
-├── 📂public/
-│   └── 📂assets/       
-│         ├── 📂fonts/   
-│         ├── 📂icon/   
-│         └── 📂images/   
-├── 📂src/
-│   ├── 📂components/        
-│   ├── 📂js/                         
-│   └── 📂pages/               
-│   📄main.js    
-│   📄style.css           
-├── 📄.gitignore   
-├── 📄index.html   
-├── 📄package-lock.json       
-├── 📄package.json          
-├── 📄README.md                  
-└── 📄vite.config.js           
-```
-
